@@ -1,0 +1,28 @@
+{
+  "name": "recall",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "17.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "demo": "node scripts/demo.ts",
+    "scan": "node scripts/scan.ts",
+    "test": "npm test --workspaces --if-present",
+    "typecheck": "tsc",
+    "build:contract": "CARGO_TARGET_DIR=target/wasm stellar contract build",
+    "dev": "npm run dev -w @recall/web",
+    "build:web": "npm run build -w @recall/web"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "network": "testnet",
+  "recall": "CAUEBCZAKHYEIOLQW4ADGXGUMUS2BPBSGUFBASI6D3SUHVBXJLKZVGE2",
+  "account": "CA5E4ONBDFWUYNNK2BS6EKKQAU72VJOOQKYBEAWLL7YQQGA6KCHVN5TR",
+  "ownerPublicKey": "d3193003e7e2f4a24f690e033ba303b24e3efd79da3fca72a1a7ae5378a06b77",
+  "tx": {
+    "deploy_recall": "b797b762449eb8e00f3935bac92a972a8a3a708ba81f0a77b680760bdd7a5f57",
+    "bot_payment_before": "b8c93c36493c1ab2294ca6411def7698acad67bc77e818df102a500016d88c35",
+    "recall": "924d05ad0e8157da18f4a480cecca8cc5cc1e66b913060e071e95f89659cbfe5"
+  }
+}
