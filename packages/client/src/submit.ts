@@ -59,7 +59,7 @@ export async function submit(payer: Payer, op: HostOperation, { signer, inspect,
   const build = (operation: HostOperation) =>
     // A fresh Account each time, because building a transaction advances it.
     new TransactionBuilder(new Account(source.accountId(), source.sequenceNumber()), { fee: "1000000", networkPassphrase: NETWORK })
-      .addOperation(operation).setTimeout(180).build();
+      .addOperation(operation).setTimeout(600).build(); // Ten minutes, so there is time to read a wallet prompt.
   const simulate = async (tx: ReturnType<typeof build>) => {
     const sim = await server.simulateTransaction(tx);
     if (rpc.Api.isSimulationError(sim)) throw new Error(sim.error);

@@ -8,8 +8,7 @@ to a Stellar account and no longer know what is still active.
 
 **Status:** work in progress for Stellar Hacks: Full Orbit. Testnet only and not
 audited. The contract, scanner, demo and web app work. Signing works with
-a device passkey. The browser wallet connection has not been tried with a real
-wallet.
+a device passkey and with the Varial (formerly Freighter) browser wallet.
 
 ## How to run
 
@@ -61,6 +60,10 @@ One recorded demo run, which deploys its own copy of the same contract:
 
 - [An old trading bot takes 1 XLM](https://stellar.expert/explorer/testnet/tx/b8c93c36493c1ab2294ca6411def7698acad67bc77e818df102a500016d88c35)
 - [One signature revokes four permissions](https://stellar.expert/explorer/testnet/tx/924d05ad0e8157da18f4a480cecca8cc5cc1e66b913060e071e95f89659cbfe5)
+
+A real Varial wallet, through the web app:
+
+- [One wallet approval removes two token approvals](https://stellar.expert/explorer/testnet/tx/f1b720f3df0cc271b26824d2e334faf95d403602fe56f42e1a029b8bc1e58938)
 
 The bot's next payment is refused in simulation, before it reaches the ledger,
 so it has no transaction. Run the demo to see it.

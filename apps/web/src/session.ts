@@ -16,8 +16,16 @@ const unhex = (s: string) => Uint8Array.from(s.match(/../g) ?? [], (h) => parseI
 
 // ---- Browser wallet ----
 
+/** The wallet library gives up after 2 seconds, but an idle extension can take longer to wake, so ask again. */
+async function walletInstalled(): Promise<boolean> {
+  for (let attempt = 0; attempt < 3; attempt++) {
+    if ((await isConnected()).isConnected) return true;
+  }
+  return false;
+}
+
 export async function connectWallet(): Promise<Session> {
-  if (!(await isConnected()).isConnected) {
+  if (!(await walletInstalled())) {
     throw new Error("No wallet found. Install the Varial (formerly Freighter) browser extension, then reload this page.");
   }
   const access = await requestAccess();
