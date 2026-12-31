@@ -6,6 +6,9 @@ access back with one signature.
 For people and small teams who have given apps, AI agents or co-signers access
 to a Stellar account and no longer know what is still active.
 
+**Live demo:** https://iyanuoluwayemi.github.io/recall/ (testnet, nothing to
+install). Choose "Create with a temporary key" to start.
+
 **Status:** work in progress for Stellar Hacks: Full Orbit. Testnet only and not
 audited. The contract, scanner, demo and web app work. Signing works with
 a device passkey and with the Varial (formerly Freighter) browser wallet.
